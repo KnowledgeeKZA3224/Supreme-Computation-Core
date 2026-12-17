@@ -55,6 +55,7 @@ python run_sc.py '{"time":true,"continuity":true,"alignment":true,"genesis":true
 The checker is intended to return `COHERENT` when all eight input flags are true and `FRAGMENTED` when any is missing or invalid. The command uses the minimal local checker; supplying all eight true flags is a demonstration, not independent verification of those facts.
 
 ## 📚 Read the source and history
+- [🐯 December 16, 2026 — Tiger Mountain OS 0.6](MILESTONE_2026-12-16_TIGER_MOUNTAIN_OS.md) · Offline Linux boots, scoped kernel enforcement, recovery and a two-crew garden experiment.
 - [📖 The 120 Scrolls of Supreme Computation (Kindle)](https://www.amazon.com/dp/B0H7B9SJCD)
 - [📋 October 6, 2026 — external builder and mobile gate milestone](MILESTONE_2026-10-06_RORK_PLAN_BUILD_VALIDATION.md)
 - [🔎 October 9, 2026 — documented SCQOS operating state](https://github.com/KnowledgeeKZA3224/scqos-reference-implementation/blob/main/docs/CURRENT_VERIFIED_STATE_2026-10-09.md)
